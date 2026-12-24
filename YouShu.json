@@ -1,7 +1,7 @@
 {
     "author":  "YouShu",
-    "version":  "1.0.4.6",
-    "description":  "繁中服版本，支援日隨與高難內容；高難請搭配時間軸。支援自訂組合熱鍵、模式及 QT 風格。",
+    "version":  "1.0.4.7",
+    "description":  "缁讳椒鑵戦張宥囧閺堫剨绱濋弨顖涘胶閺冦儵姣冮懜鍥彯闂嗭絽鍙庣€圭櫢绱辨姗€娲犵挏瀣儗闁板秵妾梺鎾规閵嗗倹鏁幓纾嬪殰鐟峰倻绁崥鍫㈠暯闁哥偣鈧焦膩瀵繐寮?QT 妫般劍鐗搁妴?,
     "supportedJobs":  [
                           {
                               "job":  "WHM",
@@ -25,5 +25,5 @@
     "downloadUrl":  "https://raw.githubusercontent.com/YouShux/YouShu-PR-ACR-TC/main/YouShu.zip",
     "sourceRepositoryUrl":  "https://github.com/YouShux/YouShu-PR-TC",
     "sponsorUrl":  "",
-    "sha256":  "0e1bf18119f436c192294f1c7990afa5e796d059080a340758a5834ddd39936c"
+    "sha256":  "f21bd5d5e8ca6b17b9b11a2692a01ae39f33a5577a8088f473fc12806f435a17"
 }
